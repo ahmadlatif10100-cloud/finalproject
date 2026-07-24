@@ -1,0 +1,21 @@
+# Redirect root
+/ /index.html 200
+
+# Redirect old URLs
+/youtube-mp3 / 301
+/mp3-player / 301
+/player / 301
+/music / 301
+
+# API redirects
+/api/* https://api.online-mp3-player.com/api/:splat 200
+
+# Asset redirects
+/assets/* /assets/:splat 200
+
+# 404 handling
+/* /404.html 404
+
+# PWA manifest
+/manifest.json /public/manifest.json 200
+/favicon.ico /public/favicon.ico 200
